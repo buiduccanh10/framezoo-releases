@@ -17,7 +17,7 @@ Official distribution repository for **[Framezoo](https://framezoo.top)** — a 
 
 - **macOS 12+** — Apple Silicon (`arm64` `.dmg`) & Intel (`x64` `.dmg`)
 - **Windows 10 / 11** — `x64` (`.exe`) & `ARM64` (`.exe`)
-- **Android TV / Google TV** — ARM64 (`.apk`); install from the Android TV release or the download page. Android may ask you to allow installs from the app used to open the APK.
+- **Android TV / Google TV** — 32bit & 64bit (`.apk`); install from the Android TV release or the download page. Android may ask you to allow installs from the app used to open the APK.
 
 ## Social
 
