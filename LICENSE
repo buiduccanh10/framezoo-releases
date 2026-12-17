@@ -1,0 +1,27 @@
+Framezoo Proprietary Commercial Software License (EULA)
+========================================================
+
+Copyright (c) 2026 Bùi Đức Cảnh (Independent Developer, Framezoo Project)
+Legal & DMCA Contact: framezoo.top@gmail.com | legal@framezoo.top
+Website: https://framezoo.top
+
+1. Ownership and Reservation of Rights
+Framezoo client binaries, installers, user interfaces, assets, documentation, and trademarks distributed through this repository ("Framezoo") are the proprietary intellectual property of Bùi Đức Cảnh ("Operator"), except where governed by separate open-source or third-party license terms. All rights not expressly granted are reserved.
+
+2. Grant of License (End User)
+Subject to your compliance with the Framezoo Terms of Service (https://framezoo.top/legal/terms), Privacy Policy (https://framezoo.top/legal/privacy), and applicable law, Operator grants you a limited, revocable, non-exclusive, non-transferable, non-sublicensable license to download, install, and run official Framezoo client software strictly as a neutral technical media player for lawful personal use.
+
+3. Restrictions
+Except to the extent expressly permitted by mandatory applicable law or an overriding open-source license governing a specific included third-party component, you may NOT:
+- Copy, redistribute, resell, rent, lease, sublicense, or commercially exploit Framezoo software or accounts without prior written authorization from the Operator.
+- Remove, alter, or obscure proprietary notices, attribution notices (including TMDB/MDBList notices), or compliance blocklist protections.
+- Use Framezoo trademarks, logos, or branding to falsely imply endorsement or to bundle unauthorized third-party streaming sources or copyrighted media.
+
+4. Neutral Intermediary Disclaimer
+Framezoo is solely a technical player and metadata/sync client. It does not host, upload, index, cache, or distribute copyrighted movies, series, torrents, or unauthorized streams. Any third-party addons configured by a user are solely operated by their respective third parties, and Operator reserves the right to enforce DMCA/IP takedown blocklists (https://framezoo.top/legal/dmca).
+
+5. Third-Party Components & APIs
+Framezoo client releases bundle or interact with third-party open-source components, native media libraries (including LGPL-licensed FFmpeg/libmpv builds with GPL components disabled), fonts, and metadata/subtitle APIs (including TMDB, MDBList, and subtitle providers). Respective copyright notices and open-source license texts are preserved within the distributed application packages and/or on https://framezoo.top/legal/terms.
+
+6. Disclaimer of Warranties & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT, TO THE MAXIMUM EXTENT PERMITTED BY VIETNAMESE AND APPLICABLE LAW.
