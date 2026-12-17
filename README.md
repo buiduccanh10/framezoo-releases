@@ -1,6 +1,6 @@
 # Framezoo Releases
 
-Official distribution repository for **[Framezoo](https://framezoo.top)** — a video streaming media player for macOS, Windows, and Android TV, with rich movie metadata, subtitle synchronization, multi-source subtitle providers, and an open HTTP/JSON addon ecosystem.
+Official distribution repository for **[Framezoo](https://framezoo.top)** — a video streaming media player for macOS, Windows, and Android TV, with rich movie metadata, subtitle synchronization, multi-source subtitle providers.
 
 ## Links
 
@@ -8,10 +8,7 @@ Official distribution repository for **[Framezoo](https://framezoo.top)** — a 
 - **Download Framezoo (macOS, Windows & Android TV):** [Download Framezoo](https://framezoo.top/download)
 - **Android TV Releases:** [Browse Android TV releases](https://github.com/buiduccanh10/framezoo-releases/releases?q=android-tv)
 - **Features & Subtitle Sync:** [Features & Experience](https://framezoo.top/experience)
-- **Open Addon Ecosystem:** [Addon Ecosystem](https://framezoo.top/ecosystem)
 - **Build an Addon:** [Addon Developer Guide](https://framezoo.top/create-addon)
-- **Desktop First-Launch Setup (Gatekeeper & SmartScreen):** [Installation Guide](https://framezoo.top/guide/install)
-- **Tiếng Việt:** [Trang chủ Framezoo](https://framezoo.top/vi) · [Tải Framezoo](https://framezoo.top/vi/download)
 
 ## Supported Platforms
 
