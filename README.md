@@ -20,3 +20,4 @@ Official distribution repository for **[Framezoo](https://framezoo.top)** — a 
 
 - TikTok: [@framezoo.top](https://www.tiktok.com/@framezoo.top)
 - Threads: [@framezoo.top](https://www.threads.com/@framezoo.top)
+- Discord: [@framezoo.top](https://discord.com/invite/HPPU7zAkr2)
